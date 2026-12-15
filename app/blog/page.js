@@ -17,6 +17,14 @@ export default function BlogIndex() {
       </header>
       <section className="blog-list">
         <article className="blog-card">
+          <p className="eyebrow">NIEUW · MARTIALIS · LATIJN VANAF HET BEGIN · NEDERLANDS</p>
+          <a className="blog-image-link" href="/blog/het-boek-is-van-mij-het-voordragen-is-van-jou"><img className="blog-image" src="https://substackcdn.com/image/fetch/$s_!uWKD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95d1e18f-bde6-4d16-a992-6607c4c8fdcc_1536x1024.png" alt="" /></a>
+          <h2><a href="/blog/het-boek-is-van-mij-het-voordragen-is-van-jou">Het boek is van mij, het voordragen is van jou</a></h2>
+          <p className="blog-meta">Martialis, <em>Epigrammen</em> 1.38 · Eén regel Latijn, vanaf het begin uitgelegd · Nederlands</p>
+          <p>Iemand in Rome draagt de gedichten van Martialis voor alsof hij ze zelf heeft geschreven. Zijn antwoord bestaat uit twee regels en is een bijzonder beleefde manier om razend te zijn.</p>
+          <a className="text-link" href="/blog/het-boek-is-van-mij-het-voordragen-is-van-jou">Lees de les in het Nederlands →</a>
+        </article>
+        <article className="blog-card">
           <p className="eyebrow">NIEUW · MARTIAL · LATIN FROM SCRATCH · ENGLISH</p>
           <a className="blog-image-link" href="/blog/the-book-is-mine-the-reading-is-yours"><img className="blog-image" src="https://substackcdn.com/image/fetch/$s_!uWKD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95d1e18f-bde6-4d16-a992-6607c4c8fdcc_1536x1024.png" alt="" /></a>
           <h2><a href="/blog/the-book-is-mine-the-reading-is-yours">The Book Is Mine, The Reading Is Yours</a></h2>
