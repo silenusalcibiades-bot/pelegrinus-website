@@ -33,12 +33,12 @@ export default function EnglishHome() {
         <p>Pelegrinus offers rigorous language instruction alongside an introduction to classical literature and culture. We work systematically through grammar and vocabulary, practise translation, and move gradually towards reading authentic Latin texts.</p>
         <p>Teaching is structured, explanations are careful, and the aim is to develop genuine skills. The purpose is not merely to learn about Latin, but to learn Latin.</p>
         <div className="course-offer">
-          <p className="eyebrow">FOUNDING COHORT · JANUARY 2027</p><h2>Read Latin from the Sources</h2>
+          <p className="eyebrow">FOUNDING COHORT · FEBRUARY–MARCH 2027</p><h2>Read Latin from the Sources</h2>
           <p><strong>An introduction to reading Latin</strong></p>
           <p>Have you always wanted to learn to read Latin but never had the opportunity to begin? This online beginners' course introduces you to the language over six weeks, using authentic Latin texts. You will acquire the grammatical and linguistic foundations needed to understand texts carefully. No prior knowledge is required.</p>
           <p>The course consists of six live online lessons of 90 minutes each. Allow approximately 30 minutes per week for independent practice in addition to the lessons.</p>
           <ul>
-            <li><strong>Dates:</strong> Wednesdays, 13, 20 and 27 January; 10, 17 and 24 February 2027</li>
+            <li><strong>Dates:</strong> Wednesdays, 10, 17 and 24 February; 10, 17 and 24 March 2027</li>
             <li><strong>Time:</strong> 19:30–21:00 (Netherlands time)</li>
             <li><strong>Format:</strong> Online via Zoom</li>
             <li><strong>Course language:</strong> Dutch</li>
@@ -46,7 +46,7 @@ export default function EnglishHome() {
             <li><strong>Price:</strong> €225 for the complete course</li>
             <li><strong>Group size:</strong> Minimum 6, maximum 8 participants</li>
           </ul>
-          <p>This first edition is a founding cohort. You will take part in the inaugural delivery of the course; participants' experience and feedback will help shape future editions.</p>
+          <p>This first edition is a founding cohort. You will take part in the inaugural delivery of the course; participants' experience and feedback will help shape future editions. The course will run only if at least six participants confirm and pay for their place. Your initial expression of interest is provisional and non-binding. Once there is sufficient interest, I will contact you with details of final registration and payment.</p>
           <p><strong>Dr David Kromhout</strong> is a teacher of classical languages and a researcher. His academic background is in the classical languages and the study of ancient texts. His teaching places careful reading and understanding of original sources at its centre.</p>
           <p>Please note that the course itself is taught in Dutch. To enquire or register, email us with your name and the course title. I will contact you personally to confirm your place; you will then receive an invoice for €225, payable by bank transfer.</p>
           <a className="button" href="mailto:silenusalcibiades@gmail.com?subject=Registration%20Read%20Latin%20from%20the%20Sources&body=Dear%20David%2C%0A%0AI%20would%20like%20to%20register%20for%20Read%20Latin%20from%20the%20Sources.%0A%0AMy%20name%3A%20">Enquire by email →</a>
