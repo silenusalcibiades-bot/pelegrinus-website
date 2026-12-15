@@ -25,12 +25,6 @@ export default function EnglishBlogIndex() {
           <a className="text-link" href="/blog/the-book-is-mine-the-reading-is-yours">Read the lesson →</a>
         </article>
         <article className="blog-card">
-          <p className="eyebrow">SUBSTACK · ENGLISH</p>
-          <h2><a href="/blog/the-book-is-mine-the-reading-is-yours">The Book Is Mine, The Reading Is Yours</a></h2>
-          <p className="blog-meta">A new essay from the Pelegrinus newsletter.</p>
-          <a className="text-link" href="/blog/the-book-is-mine-the-reading-is-yours">Read the essay →</a>
-        </article>
-        <article className="blog-card">
           <p className="eyebrow">POMPEII · LATIN FROM SCRATCH · ENGLISH</p>
           <a className="blog-image-link" href="/blog/not-loving-you"><img className="blog-image" src="/images/martial-sabidius-pompeii.jpg" alt="Pompeii comic illustration of two Romans beside a wall inscription" /></a>
           <h2><a href="/blog/not-loving-you">I Don't Love You. I Couldn't Tell You Why.</a></h2>
