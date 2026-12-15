@@ -17,10 +17,18 @@ export default function EnglishBlogIndex() {
       </header>
       <section className="blog-list">
         <article className="blog-card">
-          <p className="eyebrow">NEW · SUBSTACK · ENGLISH</p>
-          <h2><a href="https://silenusalcibiadesphd.substack.com/p/the-book-is-mine-the-reading-is-yours" target="_blank" rel="noreferrer">The Book Is Mine, The Reading Is Yours</a></h2>
+          <p className="eyebrow">NEW · MARTIAL · LATIN FROM SCRATCH · ENGLISH</p>
+          <a className="blog-image-link" href="/blog/the-book-is-mine-the-reading-is-yours"><img className="blog-image" src="https://substackcdn.com/image/fetch/$s_!uWKD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95d1e18f-bde6-4d16-a992-6607c4c8fdcc_1536x1024.png" alt="" /></a>
+          <h2><a href="/blog/the-book-is-mine-the-reading-is-yours">The Book Is Mine, The Reading Is Yours</a></h2>
+          <p className="blog-meta">Martial, <em>Epigrams</em> 1.38 · One line of Latin, explained from scratch</p>
+          <p>Someone in Rome is reciting Martial’s poems as if they were his own. Martial’s two-line reply is a very polite way to be furious.</p>
+          <a className="text-link" href="/blog/the-book-is-mine-the-reading-is-yours">Read the lesson →</a>
+        </article>
+        <article className="blog-card">
+          <p className="eyebrow">SUBSTACK · ENGLISH</p>
+          <h2><a href="/blog/the-book-is-mine-the-reading-is-yours">The Book Is Mine, The Reading Is Yours</a></h2>
           <p className="blog-meta">A new essay from the Pelegrinus newsletter.</p>
-          <a className="text-link" href="https://silenusalcibiadesphd.substack.com/p/the-book-is-mine-the-reading-is-yours" target="_blank" rel="noreferrer">Read the essay on Substack ↗</a>
+          <a className="text-link" href="/blog/the-book-is-mine-the-reading-is-yours">Read the essay →</a>
         </article>
         <article className="blog-card">
           <p className="eyebrow">POMPEII · LATIN FROM SCRATCH · ENGLISH</p>
