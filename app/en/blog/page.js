@@ -17,6 +17,12 @@ export default function EnglishBlogIndex() {
       </header>
       <section className="blog-list">
         <article className="blog-card">
+          <p className="eyebrow">NEW · SUBSTACK · ENGLISH</p>
+          <h2><a href="https://silenusalcibiadesphd.substack.com/p/the-book-is-mine-the-reading-is-yours" target="_blank" rel="noreferrer">The Book Is Mine, The Reading Is Yours</a></h2>
+          <p className="blog-meta">A new essay from the Pelegrinus newsletter.</p>
+          <a className="text-link" href="https://silenusalcibiadesphd.substack.com/p/the-book-is-mine-the-reading-is-yours" target="_blank" rel="noreferrer">Read the essay on Substack ↗</a>
+        </article>
+        <article className="blog-card">
           <p className="eyebrow">POMPEII · LATIN FROM SCRATCH · ENGLISH</p>
           <a className="blog-image-link" href="/blog/not-loving-you"><img className="blog-image" src="/images/martial-sabidius-pompeii.jpg" alt="Pompeii comic illustration of two Romans beside a wall inscription" /></a>
           <h2><a href="/blog/not-loving-you">I Don't Love You. I Couldn't Tell You Why.</a></h2>
