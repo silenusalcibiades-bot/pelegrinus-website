@@ -17,6 +17,12 @@ export default function BlogIndex() {
       </header>
       <section className="blog-list">
         <article className="blog-card">
+          <p className="eyebrow">NIEUW · SUBSTACK · ENGLISH</p>
+          <h2><a href="https://silenusalcibiadesphd.substack.com/p/the-book-is-mine-the-reading-is-yours" target="_blank" rel="noreferrer">The Book Is Mine, The Reading Is Yours</a></h2>
+          <p className="blog-meta">Een nieuw essay uit de Engelstalige Pelegrinus-nieuwsbrief.</p>
+          <a className="text-link" href="https://silenusalcibiadesphd.substack.com/p/the-book-is-mine-the-reading-is-yours" target="_blank" rel="noreferrer">Lees het essay op Substack ↗</a>
+        </article>
+        <article className="blog-card">
           <p className="eyebrow">POMPEII · LATIJN VANAF HET BEGIN · NEDERLANDS</p>
           <a className="blog-image-link" href="/blog/ik-hou-niet-van-je"><img className="blog-image" src="/images/martial-sabidius-pompeii.jpg" alt="Humoristische Pompeii-illustratie van twee Romeinen bij een muuropschrift" /></a>
           <h2><a href="/blog/ik-hou-niet-van-je">Ik hou niet van je. Waarom? Dat kan ik niet zeggen.</a></h2>
