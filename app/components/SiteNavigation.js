@@ -26,7 +26,7 @@ export default function SiteNavigation({ language = "nl", page = "home" }) {
             </>
           ) : (
             <>
-              <a href="/#cursussen">Cursussen</a>
+              <a href="/#cursus">Cursussen</a>
               <a href="/blog">Blog</a>
               <a href="/#over">Over mij</a>
               <a href="/#contact">Contact</a>
