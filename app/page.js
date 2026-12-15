@@ -36,13 +36,13 @@ export default function Home() {
         <p>Pelegrinus biedt gedegen taalonderwijs in combinatie met een kennismaking met de klassieke literatuur en cultuur. We werken systematisch aan grammatica en woordenschat, oefenen met vertalen en bouwen geleidelijk toe naar het lezen van authentieke Latijnse teksten.</p>
         <p>Het onderwijs is gestructureerd, de uitleg zorgvuldig en het doel is dat je echte vaardigheden ontwikkelt. Het gaat niet alleen om iets over Latijn te leren, maar om Latijn te leren.</p>
         <div className="course-offer">
-          <p className="eyebrow">EERSTE CURSUSGROEP · JANUARI 2027</p>
+          <p className="eyebrow">EERSTE CURSUSGROEP · FEBRUARI–MAART 2027</p>
           <h2>Read Latin from the Sources</h2>
           <p><strong>Een eerste kennismaking met het Latijn</strong></p>
           <p>Wil je Latijn leren lezen, maar heb je nooit de gelegenheid gehad om ermee te beginnen? In deze online beginnerscursus maak je in zes weken kennis met de taal aan de hand van authentieke Latijnse teksten. Je leert de grammaticale en taalkundige basis die nodig is om teksten zorgvuldig te begrijpen. Er is geen voorkennis vereist.</p>
           <p>De cursus bestaat uit zes live online lessen van 90 minuten. Reken daarnaast op ongeveer 30 minuten zelfstandige oefening per week.</p>
           <ul>
-            <li><strong>Data:</strong> woensdag 13, 20 en 27 januari; 10, 17 en 24 februari 2027</li>
+            <li><strong>Data:</strong> woensdag 10, 17 en 24 februari; 10, 17 en 24 maart 2027</li>
             <li><strong>Tijd:</strong> 19.30–21.00 uur (Nederlandse tijd)</li>
             <li><strong>Locatie:</strong> online via Zoom</li>
             <li><strong>Voertaal:</strong> Nederlands</li>
@@ -50,7 +50,7 @@ export default function Home() {
             <li><strong>Prijs:</strong> €225 voor de volledige cursus</li>
             <li><strong>Groepsgrootte:</strong> minimaal 6, maximaal 8 deelnemers</li>
           </ul>
-          <p>Deze eerste editie is een founding cohort. Je neemt deel aan de eerste uitvoering van de cursus; de ervaringen en feedback van deelnemers helpen om toekomstige edities verder te ontwikkelen.</p>
+          <p>Deze eerste editie is een founding cohort. Je neemt deel aan de eerste uitvoering van de cursus; de ervaringen en feedback van deelnemers helpen om toekomstige edities verder te ontwikkelen. De cursus gaat alleen door als minimaal zes deelnemers hun deelname hebben bevestigd en betaald. Je aanmelding is voorlopig en vrijblijvend. Zodra er voldoende belangstelling is, ontvang je bericht en informatie over de definitieve inschrijving en betaling.</p>
           <p><strong>Dr David Kromhout</strong> is docent klassieke talen en onderzoeker. Hij heeft een academische achtergrond in de klassieke talen en de studie van oude teksten. In zijn onderwijs staat het zorgvuldig lezen en begrijpen van oorspronkelijke bronnen centraal.</p>
           <p>Aanmelden kan per e-mail. Vermeld je naam en dat je je wilt aanmelden voor Read Latin from the Sources. Ik neem persoonlijk contact met je op om je inschrijving te bevestigen; daarna ontvang je een factuur van €225, te betalen per bankoverschrijving.</p>
           <a className="button" href="mailto:silenusalcibiades@gmail.com?subject=Aanmelding%20Read%20Latin%20from%20the%20Sources&body=Beste%20David%2C%0A%0AIk%20wil%20me%20graag%20aanmelden%20voor%20Read%20Latin%20from%20the%20Sources.%0A%0AMijn%20naam%3A%20">Aanmelden per e-mail →</a>
